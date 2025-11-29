@@ -1,0 +1,8 @@
+# Stable environment configuration
+# Run: pip install -r requirements.txt
+
+ollama==0.1.34
+python-dotenv==1.0.1
+
+# To upgrade dependencies intentionally in the future:
+# pip install --upgrade -r requirements.txt
