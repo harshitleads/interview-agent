@@ -26,3 +26,7 @@ Built to validate whether LLMs could reliably evaluate structured PM responses. 
 ---
 
 *For the production version, see [PM Salary Ace](https://pm-salary-quest.lovable.app) | [Portfolio write-up](https://harshit.ai/work/pm-salary-ace)*
+
+---
+
+Built by [Harshit Sharma](https://harshit.ai).
